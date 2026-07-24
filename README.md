@@ -26,6 +26,7 @@
 | [0073-set-matrix-zeroes](https://github.com/ankitpathak62/LEETCODE-PROBLEM-SOLUTION/tree/master/0073-set-matrix-zeroes) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/ankitpathak62/LEETCODE-PROBLEM-SOLUTION/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/ankitpathak62/LEETCODE-PROBLEM-SOLUTION/tree/master/3513-number-of-unique-xor-triplets-i) |
+| [3514-number-of-unique-xor-triplets-ii](https://github.com/ankitpathak62/LEETCODE-PROBLEM-SOLUTION/tree/master/3514-number-of-unique-xor-triplets-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -39,6 +40,7 @@
 | ------- |
 | [0224-basic-calculator](https://github.com/ankitpathak62/LEETCODE-PROBLEM-SOLUTION/tree/master/0224-basic-calculator) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/ankitpathak62/LEETCODE-PROBLEM-SOLUTION/tree/master/3513-number-of-unique-xor-triplets-i) |
+| [3514-number-of-unique-xor-triplets-ii](https://github.com/ankitpathak62/LEETCODE-PROBLEM-SOLUTION/tree/master/3514-number-of-unique-xor-triplets-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -47,6 +49,7 @@
 |  |
 | ------- |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/ankitpathak62/LEETCODE-PROBLEM-SOLUTION/tree/master/3513-number-of-unique-xor-triplets-i) |
+| [3514-number-of-unique-xor-triplets-ii](https://github.com/ankitpathak62/LEETCODE-PROBLEM-SOLUTION/tree/master/3514-number-of-unique-xor-triplets-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -55,4 +58,8 @@
 |  |
 | ------- |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/ankitpathak62/LEETCODE-PROBLEM-SOLUTION/tree/master/3501-maximize-active-section-with-trade-ii) |
+## Enumeration
+|  |
+| ------- |
+| [3514-number-of-unique-xor-triplets-ii](https://github.com/ankitpathak62/LEETCODE-PROBLEM-SOLUTION/tree/master/3514-number-of-unique-xor-triplets-ii) |
 <!---LeetCode Topics End-->
